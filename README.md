@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm holy108
 
-<!--
-**holy108/holy108** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on holy108 and clean tooling.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=holy108&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=holy108&theme=tokyonight" />
+
+![Profile views](https://komarev.com/ghpvc/?username=holy108&color=3178C6)
